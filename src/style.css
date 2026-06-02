@@ -1,0 +1,23 @@
+ body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.btnday{
+    padding: 10px 20px;
+    background-color: #159ec7;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btnnight{
+    padding: 10px 20px;
+    background-color: #000000;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
